@@ -7,3 +7,5 @@ Test Users
 Swilliams@Gmail.com - Swilliam1
 
 rashad.k@guardpal.com - password123
+
+aiden.kapoor@guardpal.com - password123
