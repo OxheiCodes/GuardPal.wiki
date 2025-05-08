@@ -11,3 +11,5 @@ rashad.k@guardpal.com - password123
 aiden.kapoor@guardpal.com - password123
 
 sophia.carter@guardpal.com - password123
+
+seamus.murphy@gmail.com - Password123
