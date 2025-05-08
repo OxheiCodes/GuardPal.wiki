@@ -13,3 +13,5 @@ aiden.kapoor@guardpal.com - password123
 sophia.carter@guardpal.com - password123
 
 seamus.murphy@gmail.com - Password123
+
+ jessica.smith@gmail.com - Password123
