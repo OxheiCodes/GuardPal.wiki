@@ -16,6 +16,9 @@ seamus.murphy@gmail.com - Password123
 
  jessica.smith@gmail.com - Password123
 
+Scotty@gmail.com - password123
+
+
 JohnD@gmail.com - Testing
 
 
